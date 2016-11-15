@@ -1,8 +1,10 @@
 ### Add plot_filtering_RaceID() function?
 
 
-![](https://snag.gy/zrC8uT.jpg)
+![image](https://snag.gy/zrC8uT.jpg)
 
+
+### Code with 2 dependencies
 ```
 
 percentage_formatter <-function (x, digitz = 3) {

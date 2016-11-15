@@ -2,6 +2,7 @@
 
 
 ![img](http://snag.gy/zrC8uT.jpg)
+See [Example image](http://snag.gy/zrC8uT.jpg)
 
 ### Code with 2 dependencies
 ```

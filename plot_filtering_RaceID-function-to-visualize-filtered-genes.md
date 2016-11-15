@@ -1,8 +1,7 @@
 ### Add plot_filtering_RaceID() function?
 
 
-![image](https://snag.gy/zrC8uT.jpg)
-
+![img](http://snag.gy/zrC8uT.jpg)
 
 ### Code with 2 dependencies
 ```
